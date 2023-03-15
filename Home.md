@@ -1,46 +1,53 @@
 Global Recruiting Process v0.0 beta
-Abbreviation:
-Index
-Introduction
-Recruitment
-To-do plans:
+
+# Abbreviation:
+
+# Index
+
+# Introduction
+
+# Recruitment
+
+## To-do plans:
+
 Office 365 Excel/ Google Sheet
 
-Page Careers
+## Page Careers
 
-Human Capital management HCM (third-party)
+## Human Capital management HCM (third-party)
 
-Application Tracking System (ATS)
+## Application Tracking System (ATS)
 
 https://jazzhr.com/
 
 https://join.com/
 
-Job Portal https://indeed.com/
+## Job Portal
+https://indeed.com/
 
 https://linkedin.com/
 
-Sourcing
-Sourcing in Internal
+## Sourcing
+### Sourcing in Internal
 
 Internal Database
 
 HCM/Job Portal/ATS
 
-Sourcing in External
+#### Sourcing in External
 
 https://business.linkedin.com/talent-solutions/recruiter
 
-Credentialing
-Manually
+# Credentialing
+## Manually
 
 Email, Phone
 
-In-house software
+## In-house software
 
 Office 365 (SharePoint, Form)
 
-Third-party software (Agencies)
+## Third-party software (Agencies)
 
 https://www.hireright.com/
 
@@ -50,10 +57,10 @@ https://credentialcheck.com/
 
 https://www.sterlingrisq.com/
 
-Onboarding
-Training
+# Onboarding
+## Training
 LinkedIn Learning: https://www.linkedin.com/learning/
 
 LinkedIn Learning (Free): https://opportunity.linkedin.com/skills-for-in-demand-jobs?lr=1
 
-Reference:
+# Reference:
