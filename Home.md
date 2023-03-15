@@ -61,6 +61,6 @@ https://www.sterlingrisq.com/
 ## Training
 LinkedIn Learning: https://www.linkedin.com/learning/
 
-LinkedIn Learning (Free): https://opportunity.linkedin.com/skills-for-in-demand-jobs?lr=1
+LinkedIn Learning (Free): https://opportunity.linkedin.com/skills-for-in-demand-jobs
 
 # Reference:
