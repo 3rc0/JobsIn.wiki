@@ -1,4 +1,4 @@
-Global Recruiting Process v0.0 beta
+# Global Recruiting Process v0.0 beta
 
 # Abbreviation:
 
