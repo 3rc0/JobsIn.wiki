@@ -14,9 +14,11 @@ Office 365 Excel/ Google Sheet
 
 ## Page Careers
 
-## Human Capital management HCM (third-party)
+## Human Capital Management HCM (third-party)
 
 ## Application Tracking System (ATS)
+
+In-house ATS
 
 https://jazzhr.com/
 
