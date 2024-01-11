@@ -1,1 +1,3 @@
-العربية English کوردی
+اللغة العربية
+English Language
+ زمانی کوردی
