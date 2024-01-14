@@ -1,4 +1,4 @@
-`اختار اللغة ‐ Choose the language ‐ زمانەکە هەڵبژێرە`
+اختار اللغة ‐ Choose the language ‐ زمانەکە هەڵبژێرە
 -
 [اللغة العربية](https://github.com/3rc0/JobsIn/wiki/JobsIn%E2%80%90AR)
 -
